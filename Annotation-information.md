@@ -1,0 +1,2 @@
+We've put together a [master-table](https://docs.google.com/spreadsheets/d/1oZecOsvtQEh5pQkIf8cB6CyhPKVrQuko/edit?usp=sharing&ouid=109213758729139164620&rtpof=true&sd=true) with information about each annotation included in neuromaps.
+If you use one of the annotations in your work, please cite the relevant papers listed in the table.
